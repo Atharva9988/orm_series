@@ -28,5 +28,6 @@ class Rating(models.Model):
     restaurant = models.ForeignKey(Restaurant, on_delete=models.CASCADE)
     rating = models.IntegerField()
 
-def __str__(self):
-    return f"Rating: {self.rating}"
+    def __str__(self):
+        return f"Rating: {self.rating}"
+
