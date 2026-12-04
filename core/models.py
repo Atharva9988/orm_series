@@ -20,4 +20,4 @@ class Rating(models.Model):
     rating = models.IntegerField()
 
 def __str__(self):
-    return f"ating {self.rating} "
+    return f"Rating: {self.rating}"
