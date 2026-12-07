@@ -4,7 +4,7 @@ from django.db import connection
 
 def run():
 
-    restaurant = Restaurant.objects.first()
+    restaurant = Restaurant.objects.first()[0]
     print(restaurant)
 
     print(connection.queries)
