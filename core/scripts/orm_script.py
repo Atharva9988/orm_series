@@ -6,7 +6,7 @@ def run():
     Restaurant.objects.create(
         name = "Frost Delight",
         date_opened = timezone.now(),
-        restaurant_type = Restaurant.TypeChoices.DESSERT,
+        restaurant_type = Restaurant.TypeChoices.INDIAN,
         latitude = 40.7128,
         longitude = -74.0060
     )
