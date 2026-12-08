@@ -4,4 +4,4 @@ from django.utils import timezone
 from django.db import connection
 
 def run():
-    Rating.objects.all()
+    print(RRating.objects.all())
