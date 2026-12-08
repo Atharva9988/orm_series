@@ -6,3 +6,5 @@ from django.db import connection
 def run():
     restaurants = Restaurant.objects.first()
     user = User.objects.first()
+
+    Rating.objects.create(user=user, restaurant=restaurants, rating=5)
