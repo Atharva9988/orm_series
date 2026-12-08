@@ -5,20 +5,13 @@ from django.db import connection
 from pprint import pprint
 
 def run():
-    Sale.objects.create(
-        restaurant=Restaurant.objects.first(),
-        income=1000.00,
-        datetime=timezone.now()
-    )
+    user = User.objects.first()
+    restaurant = Restaurant.objects.first()
 
-    Sale.objects.create(
-            restaurant=Restaurant.objects.first(),
-            income=4000.00,
-            datetime=timezone.now()
-        )
+    print(Rating.objects.get_or_create(
+        user=user, 
+        restaurant=restaurant,
+        rating=7
+    ))
 
-    Sale.objects.create(
-            restaurant=Restaurant.objects.first(),
-            income=8000.00,
-            datetime=timezone.now()
-        )
+    pprint(connection.queries)
