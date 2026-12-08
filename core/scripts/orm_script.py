@@ -4,6 +4,7 @@ from django.utils import timezone
 from django.db import connection
 
 def run():
-    print(Rating.objects.exclude(rating__gt=5))
+    restaurant = Restaurant.objects.first()
+    print (restaurant.name)
     # print(Rating.objects.filter(rating=3))
     print(connection.queries)
