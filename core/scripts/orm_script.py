@@ -3,9 +3,11 @@ from django.utils import timezone
 from django.db import connection
 
 def run():
-
-    restaurant = Restaurant.objects.first()[0]
-    print(restaurant)
+    Restaurant.objects.create(
+        name = "Frost Delight",
+        date_opened = timezone.now(),
+        restaurant_type = Restaurant.TypeChoices.DESSERT,
+    )
 
     print(connection.queries)
     
