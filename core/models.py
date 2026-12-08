@@ -31,7 +31,7 @@ class Rating(models.Model):
     def __str__(self):
         return f"Rating: {self.rating}"
 
-class Sales(models.Model):
-    restaurant = models.ForeignKey(Restaurant, on_delete=models.SET_NULL, null=True)
+class Sale(models.Model):
+    restaurant = models.ForeignKey(Restaurant, on_delete=models.SET_NULL, null=True, related_name='sale')
     income = models.DecimalField(max_digits=8, decimal_places=2)
-    daytime = models.DateTimeField()
+    datetime = models.DateTimeField()
