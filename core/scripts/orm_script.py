@@ -5,9 +5,7 @@ from django.db import connection
 from pprint import pprint
 
 def run():
-    restaurant = Restaurant.objects.first()
-    print (restaurant.name)
-    restaurant.name = "New Delight"
-    restaurant.save()
+    rating = Rating.objects.first()
+    print(rating.restaurant)
     # print(Rating.objects.filter(rating=3))
     pprint(connection.queries)
