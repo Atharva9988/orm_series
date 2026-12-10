@@ -8,10 +8,4 @@ def run():
     user = User.objects.first()
     restaurant = Restaurant.objects.first()
 
-    print(Rating.objects.get_or_create(
-        user=user, 
-        restaurant=restaurant,
-        rating=7
-    ))
-
-    pprint(connection.queries)
+    Rating.objects.create(user=user, restaurant=restaurant, rating=8)
