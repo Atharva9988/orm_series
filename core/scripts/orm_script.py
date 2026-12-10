@@ -8,7 +8,7 @@ def run():
     user = User.objects.first()
     restaurant = Restaurant.objects.first()
 
-    rating = Rating(user=user, restaurant=restaurant, rating=11)
+    rating = Rating(user=user, restaurant=restaurant, rating=8)
 
     rating.full_clean()
     rating.save()
