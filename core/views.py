@@ -8,10 +8,9 @@ def index(request):
         form = RatingForm(request.POST)
 
         if form.is_valid():
-            form.save()
-            form = RatingForm()
+            print(form.cleaned_data)
+        else:
+            return render(request, 'index.html', {'form': form})
 
-    else:
-        form = RatingForm()
-
+    content = {'form': RatingForm()}
     return render(request, 'index.html', {'form': form})
