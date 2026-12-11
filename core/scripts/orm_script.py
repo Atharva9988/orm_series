@@ -5,7 +5,6 @@ from django.db import connection
 from pprint import pprint
 
 def run():
-    restaurant = Restaurant.objects.first()
-    print(restaurant.delete())
+    Restaurant.objects.first().delete()
 
     print(connection.queries)
