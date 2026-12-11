@@ -8,5 +8,7 @@ def run():
     restaurant = Restaurant.objects.first()
     print(restaurant.name)
 
-    restaurant.name = "New Restaurant Name"
-    restaurant.save()
+    restaurant.name = "New Waffle"
+    restaurant.save(update_fields=['name'])
+
+    print(connection.queries)
