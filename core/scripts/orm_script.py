@@ -5,10 +5,8 @@ from django.db import connection
 from pprint import pprint
 
 def run():
-    user = User.objects.first()
     restaurant = Restaurant.objects.first()
+    print(restaurant.name)
 
-    rating = Rating(user=user, restaurant=restaurant, rating=8)
-
-    rating.full_clean()
-    rating.save()
+    restaurant.name = "New Restaurant Name"
+    restaurant.save()
