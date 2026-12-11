@@ -6,8 +6,6 @@ from pprint import pprint
 
 def run():
     restaurant = Restaurant.objects.first()
-    print(restaurant.pk)
-
-    print(restaurant.ratings.all())
+    print(restaurant.delete())
 
     print(connection.queries)
