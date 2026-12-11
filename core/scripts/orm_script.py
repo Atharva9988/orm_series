@@ -5,10 +5,12 @@ from django.db import connection
 from pprint import pprint
 
 def run():
-    restaurant = Restaurant.objects.first()
-    print(restaurant.name)
-
-    restaurant.name = "New Waffle"
-    restaurant.save(update_fields=['name'])
+    restaurant = Restaurant()
+    restaurant.name = 'Bangalore Delights'
+    restaurant.date_opened = timezone.now().date()
+    restaurant.restaurant_type = Restaurant.TypeChoices.INDIAN
+    restaurant.longitude = 12.9716
+    restaurant.latitude = 77.5946
+    restaurant.save()
 
     print(connection.queries)
